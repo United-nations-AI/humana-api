@@ -2,7 +2,7 @@
   "name": "humana-api",
   "version": "0.1.0",
   "private": true,
-  "main": "dist/index.js",
+  "main": "dist/src/index.js",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/local-dev.ts",

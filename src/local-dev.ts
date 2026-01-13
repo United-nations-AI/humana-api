@@ -5,11 +5,11 @@ import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import multer from 'multer';
-import { healthHandler } from './handlers/health';
-import { chatHandler } from './handlers/chat';
-import { sttHandler } from './handlers/stt';
-import { ttsHandler } from './handlers/tts';
-import { verifySupabaseJwt } from './auth';
+import { healthHandler } from './handlers/health.js';
+import { chatHandler } from './handlers/chat.js';
+import { sttHandler } from './handlers/stt.js';
+import { ttsHandler } from './handlers/tts.js';
+import { verifySupabaseJwt } from './auth.js';
 
 // Load .env from project root
 // When running from apps/api, go up two levels to project root (apps/api -> apps -> root)

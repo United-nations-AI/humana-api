@@ -1,10 +1,10 @@
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
 import dotenv from 'dotenv';
-import { verifySupabaseJwt } from './auth';
-import { chatHandler } from './handlers/chat';
-import { sttHandler } from './handlers/stt';
-import { ttsHandler } from './handlers/tts';
-import { healthHandler } from './handlers/health';
+import { verifySupabaseJwt } from './auth.js';
+import { chatHandler } from './handlers/chat.js';
+import { sttHandler } from './handlers/stt.js';
+import { ttsHandler } from './handlers/tts.js';
+import { healthHandler } from './handlers/health.js';
 
 dotenv.config();
 

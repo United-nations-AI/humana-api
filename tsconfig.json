@@ -1,9 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "lib": ["esnext"],
+    "lib": [
+      "esnext"
+    ],
     "module": "ESNext",
-    "moduleResolution": "Bundler",
+    "moduleResolution": "Node",
     "strict": true,
     "esModuleInterop": true,
     "outDir": "dist",
@@ -11,5 +13,7 @@
     "skipLibCheck": true,
     "rootDir": "."
   },
-  "include": ["src"]
+  "include": [
+    "src"
+  ]
 }
